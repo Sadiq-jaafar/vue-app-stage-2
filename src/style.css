@@ -399,4 +399,7 @@ button:focus{ outline:3px solid rgba(0,119,204,0.18); outline-offset:2px; }
 }
 @media(max-width:700px){
   .container{ padding:1rem; }
+  #app{
+      padding:1rem;
+  }
 }
